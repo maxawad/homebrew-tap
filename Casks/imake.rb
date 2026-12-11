@@ -1,6 +1,6 @@
 cask "imake" do
-  version "1.1.16,100373"
-  sha256 "7237d7810862d1f054230d81873e77b9aa94f5808423f9d667bd90d11e8cb7b3"
+  version "1.1.17,100383"
+  sha256 "67ecd2a36a10ee9ce027e5989dab88c380d135142385cb1b932b249068c862af"
 
   url "https://downloads.imake.lol/releases/#{version.csv.first}.#{version.csv.second}/iMake-macOS.dmg",
       verified: "downloads.imake.lol/"
