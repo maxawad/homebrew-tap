@@ -2,14 +2,14 @@ cask "imake" do
   version "1.1.17,100383"
   sha256 "67ecd2a36a10ee9ce027e5989dab88c380d135142385cb1b932b249068c862af"
 
-  url "https://downloads.imake.redxam.com/releases/#{version.csv.first}.#{version.csv.second}/iMake-macOS.dmg",
-      verified: "downloads.imake.redxam.com/"
+  url "https://downloads.imake.lol/releases/#{version.csv.first}.#{version.csv.second}/iMake-macOS.dmg",
+      verified: "downloads.imake.lol/"
   name "iMake"
   desc "Agent that turns prompts into apps, sites, and workflows on your own machines"
   homepage "https://imake.lol/"
 
   livecheck do
-    url "https://downloads.imake.redxam.com/releases/latest/macos.json"
+    url "https://downloads.imake.lol/releases/latest/macos.json"
     strategy :json do |json|
       "#{json["version"]},#{json["build"]}"
     end
