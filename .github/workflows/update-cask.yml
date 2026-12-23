@@ -26,7 +26,7 @@ jobs:
         run: |
           set -euo pipefail
           curl --fail --location --silent --show-error \
-            "https://downloads.imake.lol/releases/latest/macos.json?cache=${GITHUB_RUN_ID}" \
+            "https://downloads.imake.redxam.com/releases/latest/macos.json?cache=${GITHUB_RUN_ID}" \
             --output macos.json
           python3 - <<'PY' >> "$GITHUB_OUTPUT"
           import json, os, re
@@ -48,7 +48,7 @@ jobs:
         run: |
           set -euo pipefail
           curl --fail --location --silent --show-error \
-            "https://downloads.imake.lol/releases/${RELEASE_VERSION}/iMake-macOS.dmg" \
+            "https://downloads.imake.redxam.com/releases/${RELEASE_VERSION}/iMake-macOS.dmg" \
             --output iMake-macOS.dmg
           echo "${EXPECTED_SHA}  iMake-macOS.dmg" | sha256sum --check --status
           rm -f iMake-macOS.dmg macos.json
